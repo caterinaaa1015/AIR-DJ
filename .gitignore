@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings and secrets
+.env
+*.secret
+wifi_credentials.*
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Do not upload personal media recordings
+*.mp3
+*.mp4
+*.mov
+*.avi
+
+# Generated reports may be kept only in docs/ when intentionally committed
+output/
+tmp/
